@@ -3,7 +3,7 @@ Help when using Mizu and other useful info.
 
 #### Contents
 
-- [Automatic binding of system dependencies](#automatic-binding-of-system-dependencies)
+- [Automatic binding of system dependencies](#-automatic-binding-of-system-dependencies)
 
 ### <a href="#contents"><img src="https://user-images.githubusercontent.com/19890545/150034365-6561ab71-5cb4-466f-996c-ae4204ef7c12.png" alt="back" title="back" width="16px"/></a> Automatic binding of system dependencies
 
